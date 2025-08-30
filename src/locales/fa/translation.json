@@ -1,0 +1,39 @@
+{
+  "intro_title": "سلام، من دنی هستم",
+  "intro_subtitle": "توسعه‌دهنده فول‌استک",
+  "intro_tagline": "ساخت وب‌اپ‌های سریع، مقیاس‌پذیر و لذت‌بخش — از فرانت پیکسل‌پرفکت تا بک‌اند قدرتمند.",
+
+  "hero_title": "سلام! من اپلیکیشن‌های مدرن وب می‌سازم.",
+  "hero_subtitle": "توسعه‌دهنده فول‌استک (React، .NET، SQL). کدنویسی تمیز، تجربه کاربری عالی و تحویل به موقع.",
+  "hire_me": "استخدامم کن",
+  "view_work": "نمونه‌کارها",
+  "download_cv": "دانلود رزومه",
+
+  "about_title": "درباره من",
+  "about_summary": "توسعه‌دهنده فول‌استک با بیش از ۴ سال تجربه. APIهای مقیاس‌پذیر طراحی می‌کنم و با دقت روی جزئیات UI می‌سازم. عاشق بهینه‌سازی عملکرد، تجربه توسعه‌دهنده و معماری تمیز هستم.",
+  "about_frontend_k": "فرانت‌اند",
+  "about_frontend_v": "React، Tailwind، Vite، Framer Motion",
+  "about_backend_k": "بک‌اند",
+  "about_backend_v": ".NET، Node.js، REST",
+  "about_db_k": "دیتابیس",
+  "about_db_v": "SQL Server، Postgres، Prisma",
+
+  "skills_title": "مهارت‌ها",
+  "projects_title": "پروژه‌ها",
+  "contact_title": "تماس",
+  "contact_name": "نام شما",
+  "contact_email": "ایمیل",
+  "contact_message": "پیام",
+  "send": "ارسال",
+
+  "sections_frontend": "فرانت‌اند",
+  "sections_backend": "بک‌اند",
+  "sections_database": "دیتابیس",
+  "sections_fullstack": "فول‌استک",
+
+  "footer_built": "ساخته‌شده با React، Vite، Tailwind و Framer Motion.",
+
+  "scroll": "اسکرول",
+  "enter": "ورود",
+  "live_demo": "مشاهده دمو →"
+}

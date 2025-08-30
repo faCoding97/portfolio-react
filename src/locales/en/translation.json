@@ -1,0 +1,39 @@
+{
+  "intro_title": "Hi, I'm Danny",
+  "intro_subtitle": "Full‑Stack Developer",
+  "intro_tagline": "Building fast, scalable, delightful web apps — from pixel‑perfect frontends to robust backends.",
+
+  "hero_title": "Hey, I build modern web apps.",
+  "hero_subtitle": "Full‑stack developer (React, .NET, SQL). Clean code, strong UX, shipped on time.",
+  "hire_me": "Hire Me",
+  "view_work": "View My Work",
+  "download_cv": "Download CV",
+
+  "about_title": "About Me",
+  "about_summary": "Full‑stack developer with 4+ years’ experience. I design scalable APIs and craft smooth UI with attention to detail. I enjoy performance tuning, DX, and clean architecture.",
+  "about_frontend_k": "Frontend",
+  "about_frontend_v": "React, Tailwind, Vite, Framer Motion",
+  "about_backend_k": "Backend",
+  "about_backend_v": ".NET, Node.js, REST",
+  "about_db_k": "Database",
+  "about_db_v": "SQL Server, Postgres, Prisma",
+
+  "skills_title": "Skills",
+  "projects_title": "Projects",
+  "contact_title": "Contact",
+  "contact_name": "Your Name",
+  "contact_email": "Email",
+  "contact_message": "Message",
+  "send": "Send",
+
+  "sections_frontend": "Frontend",
+  "sections_backend": "Backend",
+  "sections_database": "Database",
+  "sections_fullstack": "Full‑Stack",
+
+  "footer_built": "Built with React, Vite, Tailwind & Framer Motion.",
+
+  "scroll": "Scroll",
+  "enter": "Enter",
+  "live_demo": "Live Demo →"
+}

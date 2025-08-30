@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: 254 86% 59%;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    sans-serif;
+
+  @apply bg-white text-neutral-900 dark:bg-black dark:text-white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Glitch */
+.glitch {
+  position: relative;
+}
+.glitch::before,
+.glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  overflow: hidden;
+  clip-path: inset(0 0 0 0);
+}
+.glitch::before {
+  transform: translate(2px, -1px);
+  color: #4ade80;
+  opacity: 0.7;
+  animation: glitchShift 1.8s infinite linear alternate-reverse;
+}
+.glitch::after {
+  transform: translate(-2px, 1px);
+  color: #60a5fa;
+  opacity: 0.7;
+  animation: glitchShift 1.6s infinite linear alternate;
+}
+@keyframes glitchShift {
+  0% {
+    clip-path: inset(0 0 80% 0);
+  }
+  20% {
+    clip-path: inset(10% 0 60% 0);
+  }
+  40% {
+    clip-path: inset(40% 0 30% 0);
+  }
+  60% {
+    clip-path: inset(20% 0 50% 0);
+  }
+  80% {
+    clip-path: inset(60% 0 10% 0);
+  }
+  100% {
+    clip-path: inset(0 0 80% 0);
+  }
+}
+
+/* Top gradient fill */
+.progress-bg {
+  background: linear-gradient(90deg, #0ea5e9 0%, #8b5cf6 50%, #22c55e 100%);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* index.css */
+@layer base {
+  :root {
+    --bg: 255 255 255; /* light */
+    --text: 23 23 23;
+    --muted: 82 82 82;
+    --card: 240 240 240;
+  }
+  .dark {
+    --bg: 3 7 18; /* dark */
+    --text: 255 255 255;
+    --muted: 163 163 163;
+    --card: 15 23 42;
+  }
+  body {
+    background: rgb(var(--bg));
+    color: rgb(var(--text));
+  }
+  .muted {
+    color: rgb(var(--muted));
+  }
+  .card {
+    @apply rounded-2xl border;
+    border-color: rgba(var(--text), 0.12);
+    background: rgba(var(--card), 0.55);
+    backdrop-filter: blur(8px);
+  }
+}
